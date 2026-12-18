@@ -1,0 +1,16 @@
+From: GitHub noreply@github.com
+To: developer@company.com
+Subject: [GitHub] Your weekly security digest for December 16, 2026
+Date: Wed, 16 Dec 2026 08:00:05 -0500
+Hi there,
+Here is your weekly summary of Dependabot alerts and repository activity across your personal projects.
+Summary:
+• Active repositories monitored: 4
+• New critical vulnerabilities found: 0
+• Pull requests merged this week: 2
+You can review your full security overview and notification preferences anytime in your account settings:
+https://github.com/settings/security
+Need help or have questions about repository permissions? Visit our official documentation:
+https://docs.github.com/en/code-security
+Thanks,
+The GitHub Team

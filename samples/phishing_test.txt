@@ -1,0 +1,15 @@
+From Microsoft 365 Security Team no-reply@m1crosoft-account-alerts.com
+To employee@company.com
+Subject ACTION REQUIRED Unusual sign-in activity detected - Account Suspension Notice
+Date Wed, 16 Dec 2026 091422 -0500
+Dear User,
+Our automated security system detected an unauthorized login attempt to your corporate Microsoft 365 account from an unrecognized device.
+Sign-in Details
+• IP Address 185.220.101.42
+• Location Moscow, Russia
+• Status Pending Verification
+To prevent permanent suspension of your email and OneDrive access within the next 2 hours, you must verify your identity immediately using the secure portal below
+httpm1crosoft-account-alerts.comauthsession-verifyid=884920
+If you do not complete this verification step, your account credentials will be locked and escalated to IT administration.
+Thank you,
+Microsoft Account Security Operations

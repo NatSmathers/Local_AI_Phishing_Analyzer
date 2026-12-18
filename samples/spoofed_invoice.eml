@@ -1,0 +1,33 @@
+Return-Path: <bounce@xn--pypal-4ve.com>
+Received: from mail.xn--pypal-4ve.com (198.51.100.77)
+        by mx.corporate-mail.local with ESMTPS id k928374abc
+        for <employee@company.com>;
+        Fri, 18 Dec 2026 08:42:10 -0500 (EST)
+Authentication-Results: mx.corporate-mail.local;
+        spf=fail (corporate-mail.local: domain of bounce@xn--pypal-4ve.com does not designate 198.51.100.77 as permitted sender) smtp.mailfrom=bounce@xn--pypal-4ve.com;
+        dkim=fail reason="signature verification failed" header.d=paypal.com;
+        dmarc=fail (p=REJECT sp=REJECT dis=NONE) header.from=paypal.com
+Received-SPF: fail (corporate-mail.local: 198.51.100.77 is not authorized to send mail for paypal.com)
+From: "PayPal Billing Support" <billing@paypal.com>
+Reply-To: <dispute-desk@secure-resolution-center.net>
+To: employee@company.com
+Subject: Invoice #INV-994821: $849.99 Auto-Debit Scheduled Today
+Date: Fri, 18 Dec 2026 08:42:05 -0500
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Dear Customer,
+
+Your automatic payment of $849.99 USD to "Apex Cloud Storage Ltd." is scheduled to process within 3 hours.
+
+Transaction Reference: PP-88472910
+Billed IP: 203.0.113.195
+
+If you did not authorize this charge and wish to cancel the transaction immediately, please sign in to our billing resolution portal below:
+
+http://secure-resolution-center.net/billing/cancel-charge?tx=88472910
+
+If no action is taken, the funds will be deducted automatically and cannot be refunded.
+
+Sincerely,
+PayPal Billing Department
